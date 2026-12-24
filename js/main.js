@@ -108,6 +108,7 @@ async function typeWriter(element, speed = 120) {
   const characters = Array.from(originalText);
 
   element.textContent = '';
+  element.classList.remove('typed');
   element.classList.add('typing');
 
   for (const character of characters) {
@@ -116,15 +117,17 @@ async function typeWriter(element, speed = 120) {
   }
 
   element.classList.remove('typing');
+  element.classList.add('typed');
 }
 
-// 圣诞祝福逐行打字
 async function startChristmasTyping() {
   const heading = document.querySelector('#sceneHeading');
 
   if (!heading || heading.dataset.started === 'true') return;
 
   heading.dataset.started = 'true';
+
+  // 显示文字区域
   heading.classList.add('show-heading');
 
   const title = heading.querySelector('h1');
@@ -133,17 +136,17 @@ async function startChristmasTyping() {
     '.christmas-wishes p:not(.wish-to)'
   );
 
-  // 先写出 Merry Christmas
+  // 逐字写出标题
   await typeWriter(title, 130);
 
-  await wait(400);
+  await wait(500);
 
-  // 再写出 TO: My BB
+  // 逐字写出 TO
   await typeWriter(wishTo, 110);
 
-  // 最后逐行写出中文祝福
+  // 逐行写出祝福
   for (const message of messages) {
-    await wait(350);
+    await wait(400);
     await typeWriter(message, 130);
   }
 }

@@ -482,15 +482,18 @@ button { font: inherit; }
   transition: opacity 1s ease;
 }
 
-/* 打字前隐藏所有祝福文字 */
+/* 未开始打字的文字先隐藏 */
 #sceneHeading h1,
 #sceneHeading .christmas-wishes p {
-  visibility: hidden;
+  opacity: 0;
 }
 
-/* 打字时才显示当前文字 */
-#sceneHeading .typing {
-  visibility: visible;
+/* 正在打字或已经完成的文字显示 */
+#sceneHeading h1.typing,
+#sceneHeading h1.typed,
+#sceneHeading .christmas-wishes p.typing,
+#sceneHeading .christmas-wishes p.typed {
+  opacity: 1;
 }
 
 .scene-heading.show-heading {
