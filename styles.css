@@ -482,6 +482,17 @@ button { font: inherit; }
   transition: opacity 1s ease;
 }
 
+/* 打字前隐藏所有祝福文字 */
+#sceneHeading h1,
+#sceneHeading .christmas-wishes p {
+  visibility: hidden;
+}
+
+/* 打字时才显示当前文字 */
+#sceneHeading .typing {
+  visibility: visible;
+}
+
 .scene-heading.show-heading {
   opacity: 1;
   animation: none;
