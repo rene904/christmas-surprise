@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#07060b" />
+  <title>Christmas Wishes</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main id="invitation" class="invitation-screen">
+    <div class="paper-glow"></div>
+    <p class="page-label">圣诞小惊喜 · 2026</p>
+
+    <section class="book-wrap" aria-label="Christmas letter">
+      <div class="book-spread" id="bookSpread">
+        <div class="book-page left-page">
+          <div class="page-grain"></div>
+          <div class="wreath-seal" aria-hidden="true">
+            <svg viewBox="0 0 260 260" role="img" aria-label="Christmas wreath emblem">
+              <defs>
+                <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#f8e5a6"/><stop offset=".5" stop-color="#b78a3f"/><stop offset="1" stop-color="#f3d997"/>
+                </linearGradient>
+              </defs>
+              <circle cx="130" cy="137" r="83" fill="none" stroke="url(#gold)" stroke-width="2.4"/>
+              <circle cx="130" cy="137" r="74" fill="none" stroke="#c8a66a" stroke-width="1"/>
+              <g fill="none" stroke="#496947" stroke-width="5" stroke-linecap="round">
+                <path d="M70 172 C37 128 62 82 111 63 C91 94 88 118 70 172Z"/>
+                <path d="M76 178 C47 165 38 133 46 108 C67 124 78 147 76 178Z"/>
+                <path d="M190 172 C223 128 198 82 149 63 C169 94 172 118 190 172Z"/>
+                <path d="M184 178 C213 165 222 133 214 108 C193 124 182 147 184 178Z"/>
+                <path d="M82 83 C105 52 155 52 178 83"/>
+              </g>
+              <g fill="#6e8b57" stroke="#405b3a" stroke-width="1">
+                <ellipse cx="63" cy="117" rx="8" ry="18" transform="rotate(-39 63 117)"/>
+                <ellipse cx="76" cy="91" rx="8" ry="17" transform="rotate(30 76 91)"/>
+                <ellipse cx="91" cy="72" rx="7" ry="16" transform="rotate(50 91 72)"/>
+                <ellipse cx="197" cy="117" rx="8" ry="18" transform="rotate(39 197 117)"/>
+                <ellipse cx="184" cy="91" rx="8" ry="17" transform="rotate(-30 184 91)"/>
+                <ellipse cx="169" cy="72" rx="7" ry="16" transform="rotate(-50 169 72)"/>
+                <ellipse cx="59" cy="151" rx="8" ry="16" transform="rotate(-64 59 151)"/>
+                <ellipse cx="201" cy="151" rx="8" ry="16" transform="rotate(64 201 151)"/>
+              </g>
+              <g fill="#a63836" stroke="#8f2928" stroke-width="1">
+                <circle cx="70" cy="139" r="6"/><circle cx="83" cy="157" r="5"/>
+                <circle cx="190" cy="139" r="6"/><circle cx="177" cy="157" r="5"/>
+                <circle cx="111" cy="67" r="5"/><circle cx="149" cy="67" r="5"/>
+              </g>
+              <path d="M112 45 C96 25 80 36 96 50 L130 69 L164 50 C180 36 164 25 148 45 L130 58Z" fill="#d9bd82" stroke="#ad8a51" stroke-width="2"/>
+              <path d="M130 95 L139 126 L171 137 L139 147 L130 179 L120 147 L89 137 L120 126Z" fill="#d5b56d" stroke="#ae8a4b" stroke-width="2"/>
+              <circle cx="130" cy="137" r="8" fill="#f6e6bd"/>
+            </svg>
+            <div class="snowfall" aria-hidden="true">
+              <span>❄</span>
+              <span>❅</span>
+              <span>❄</span>
+              <span>❅</span>
+              <span>❄</span>
+              <span>✧</span>
+              <span>❄</span>
+              <span>❅</span>
+              <span>❄</span>
+              <span>✧</span>
+              <span>❅</span>
+              <span>❄</span>
+              <span>❅</span>
+              <span>❄</span>
+              <span>✧</span>
+              <span>❄</span>
+              <span>❅</span>
+              <span>❄</span>
+              <span>❅</span>
+              <span>❄</span>
+            </div>
+          </div>
+          <p class="seal-caption">一封只属于你的<br>圣诞邀请函</p>
+        </div>
+
+        <div class="book-spine"></div>
+
+        <div class="book-page right-page">
+          <div class="page-grain"></div>
+          <div class="letter-content">
+            <p class="letter-to">Dear 彭垲晴,</p>
+            <p class="letter-greeting">圣诞快乐，宝贝</p>
+            <p class="letter-message">今年的圣诞我不在你身边，<br>我希望以后的圣诞节都有你在身边<br>你说过你认为圣诞节很重要，<br>所以我准备了小惊喜给你</p>
+            <div class="letter-signoff">
+              <p>永远爱你的陈凯莹</p>
+              <span>25 DECEMBER 2026</span>
+            </div>
+          </div>
+          <button id="openInvite" class="letter-open" type="button">
+            <span>开启属于你的圣诞惊喜吧</span><b>↗</b>
+          </button>
+        </div>
+      </div>
+    </section>
+    <div id="magicStar" class="magic-star" aria-hidden="true">✦</div>
+    <p class="page-hint">轻轻点开这封信，进入属于你的圣诞宇宙吧</p>
+    <p class="page-footer">你永远是我的唯一</p>
+  </main>
+
+  <main id="universe" class="universe-screen">
+    <div id="treeStage" class="tree-stage">
+      <div class="star-noise"></div>
+      <div class="scene-heading" id="sceneHeading">
+
+        <h1>Merry Christmas</h1>
+
+        <div class="christmas-wishes">
+          <p class="wish-to">TO: My BB</p>
+
+          <p>要天天开心</p>
+          <p>健健康康，平平安安</p>
+          <p>还有要像这个星星一样一直闪耀 ♡</p>
+        </div>
+      </div>
+      <button id="musicToggle" class="music-toggle" type="button" aria-label="Toggle music">♫ <span>Music</span></button>
+      <div id="loadingMessage" class="loading-message">一个属于小小宇宙正在合成中...</div>
+      <div class="scene-caption"> 你可以用你的小手转他 <i>·</i> 也可以用小手放大他 <i>·</i> 也可以点照片~ </div>
+    </div>
+  </main>
+
+  <div id="memoryModal" class="memory-modal is-hidden" role="dialog" aria-modal="true" aria-labelledby="memoryTitle">
+    <button id="closeMemory" class="modal-close" aria-label="Close">×</button>
+    <article class="memory-polaroid">
+      <div class="memory-image-wrap"><img id="memoryImage" src="" alt="Our memory" /></div>
+      <div class="memory-copy">
+        <p id="memoryDate" class="memory-date"></p>
+        <h2 id="memoryTitle"></h2>
+        <p id="memoryText"></p>
+      </div>
+    </article>
+    <p class="memory-note">关于我们的一些回忆 ♡</p>
+  </div>
+
+  <audio id="backgroundMusic" loop preload="none">
+    <source src="./music/your-song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
